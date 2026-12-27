@@ -1,0 +1,5 @@
+The scheduler decides which process runs next. Round robin gives each one a short turn, which feels responsive but wastes time switching. Shortest job first has the best average waiting time but needs to know the future.
+
+A deadlock needs four things at once: a resource only one process can hold, holding while waiting, no way to take it back, and a circle of processes waiting for each other. Break any one of them and it cannot happen. Ordering the locks is the usual choice.
+
+Virtual memory gives every process its own address space. When a page is not in memory the hardware raises a page fault and the kernel loads it from disk. If this happens constantly the machine is thrashing, and adding memory helps more than a faster processor.

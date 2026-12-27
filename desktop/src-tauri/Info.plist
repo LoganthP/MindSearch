@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSDocumentsFolderUsageDescription</key><string>Index documents you authorize for local search.</string>
+  <key>NSDesktopFolderUsageDescription</key><string>Find searchable files on your Desktop.</string>
+  <key>NSDownloadsFolderUsageDescription</key><string>Include downloaded files in local search.</string>
+  <key>NSRemovableVolumesUsageDescription</key><string>Index documents on connected storage when you allow it.</string>
+</dict>
+</plist>

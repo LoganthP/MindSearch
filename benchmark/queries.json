@@ -1,0 +1,749 @@
+{
+ "about": "Labelled queries for sample-library. grade 2 = the file the person wants, 1 = also relevant. The groups up to 'images' were used to choose the model and cut-offs. 'holdout' was written afterwards and never used for tuning, so it is the number to trust.",
+ "documents": [
+  {
+   "q": "my notes about machine learning model evaluation",
+   "rel": {
+    "Study/Week 7 notes.md": 2
+   }
+  },
+  {
+   "q": "Find the document where I discussed blockchain security",
+   "rel": {
+    "Security notes/Hardening a distributed ledger.docx": 2
+   }
+  },
+  {
+   "q": "PDF containing my final-year project proposal",
+   "rel": {
+    "Final Year Project/Proposal.pdf": 2,
+    "Final Year Project/Proposal (cloud alternative).pdf": 1
+   }
+  },
+  {
+   "q": "how to recognise phishing emails",
+   "rel": {
+    "Security notes/Suspicious messages.md": 2
+   }
+  },
+  {
+   "q": "container ran out of memory and was killed",
+   "rel": {
+    "Internship/Docker deployment problems.md": 2
+   }
+  },
+  {
+   "q": "apartment lease and deposit",
+   "rel": {
+    "Personal/Rental agreement.rtf": 2,
+    "Personal/Household budget.xlsx": 1
+   }
+  },
+  {
+   "q": "solar powered irrigation",
+   "rel": {
+    "Research/Solar pump study.txt": 2
+   }
+  },
+  {
+   "q": "database normalisation",
+   "rel": {
+    "Study/Relational design.pdf": 2
+   }
+  },
+  {
+   "q": "network segmentation with firewalls",
+   "rel": {
+    "Security notes/Dividing the campus network.pdf": 2,
+    "Security notes/Incident review.html": 1
+   }
+  },
+  {
+   "q": "breach caused by an open remote desktop port",
+   "rel": {
+    "Security notes/Incident review.html": 2
+   }
+  },
+  {
+   "q": "how transformers work in NLP",
+   "rel": {
+    "Research/Attention explained.md": 2
+   }
+  },
+  {
+   "q": "statistical significance",
+   "rel": {
+    "Study/Hypothesis testing.docx": 2
+   }
+  },
+  {
+   "q": "discovering planets around other stars",
+   "rel": {
+    "Research/Exoplanet transit notes.txt": 2
+   }
+  },
+  {
+   "q": "river pollution",
+   "rel": {
+    "Research/River cleanup.html": 2
+   }
+  },
+  {
+   "q": "wind turbine location and noise",
+   "rel": {
+    "Research/Wind farm siting.pdf": 2
+   }
+  },
+  {
+   "q": "holiday plan for ancient ruins",
+   "rel": {
+    "Personal/Hampi trip.docx": 2
+   }
+  },
+  {
+   "q": "how to make coffee",
+   "rel": {
+    "Personal/Family recipes.txt": 2
+   }
+  },
+  {
+   "q": "growing herbs at home",
+   "rel": {
+    "Personal/Balcony garden.md": 2
+   }
+  },
+  {
+   "q": "multi-factor authentication advice",
+   "rel": {
+    "Security notes/Password rules.txt": 2
+   }
+  },
+  {
+   "q": "processes waiting for each other forever",
+   "rel": {
+    "Study/Operating systems summary.txt": 2
+   }
+  },
+  {
+   "q": "false alarms in radar detection",
+   "rel": {
+    "Internship/Weekly log.docx": 2,
+    "Internship/Radar handover.pptx": 2
+   }
+  },
+  {
+   "q": "monthly spending on rent and food",
+   "rel": {
+    "Personal/Household budget.xlsx": 2,
+    "Personal/Rental agreement.rtf": 1
+   }
+  },
+  {
+   "q": "tips for public speaking",
+   "rel": {
+    "Archive/untitled notes.txt": 2
+   }
+  },
+  {
+   "q": "getting customers for a new business",
+   "rel": {
+    "Study/Marketing basics.pptx": 2
+   }
+  },
+  {
+   "q": "crop disease identification on a phone",
+   "rel": {
+    "Final Year Project/Proposal.pdf": 2,
+    "Final Year Project/README.md": 2,
+    "Final Year Project/Review presentation.pptx": 2,
+    "Final Year Project/Proposal (cloud alternative).pdf": 1,
+    "Final Year Project/Progress report.docx": 1
+   }
+  },
+  {
+   "q": "why accuracy dropped in bright sunlight",
+   "rel": {
+    "Final Year Project/Progress report.docx": 2,
+    "Final Year Project/Review presentation.pptx": 1
+   }
+  },
+  {
+   "q": "ancient trade routes in Asia",
+   "rel": {
+    "Archive/Old coursework.zip": 2
+   }
+  },
+  {
+   "q": "astronomy club telescope purchase",
+   "rel": {
+    "Archive/Club minutes 2019.doc": 2
+   }
+  },
+  {
+   "q": "how plants turn light into sugar",
+   "rel": {
+    "Archive/Biology revision.ppt": 2
+   }
+  },
+  {
+   "q": "electronics lab inventory",
+   "rel": {
+    "Archive/Lab equipment.xls": 2
+   }
+  },
+  {
+   "q": "rain measurements by town",
+   "rel": {
+    "Research/Rainfall.csv": 2
+   }
+  },
+  {
+   "q": "books I want to read",
+   "rel": {
+    "Personal/Reading list.json": 2
+   }
+  }
+ ],
+ "code": [
+  {
+   "q": "Python code I wrote for binary search",
+   "rel": {
+    "Code/search_utils.py": 2
+   }
+  },
+  {
+   "q": "quicksort implementation",
+   "rel": {
+    "Code/PartitionSort.java": 2
+   }
+  },
+  {
+   "q": "rate limiting in a web server",
+   "rel": {
+    "Code/server.go": 2
+   }
+  },
+  {
+   "q": "retry with exponential backoff",
+   "rel": {
+    "Code/upload-queue.js": 2,
+    "Code/settings.yaml": 1
+   }
+  },
+  {
+   "q": "cache that evicts least recently used items",
+   "rel": {
+    "Code/lru-cache.ts": 2
+   }
+  },
+  {
+   "q": "tables for borrowing books",
+   "rel": {
+    "Code/library_schema.sql": 2
+   }
+  },
+  {
+   "q": "lexer for math expressions",
+   "rel": {
+    "Code/tokens.rs": 2
+   }
+  },
+  {
+   "q": "transfer learning training script",
+   "rel": {
+    "Final Year Project/training/train_model.py": 2
+   }
+  }
+ ],
+ "exact": [
+  {
+   "q": "NI-2025-0388",
+   "rel": {
+    "Scans/scan0012.pdf": 2
+   }
+  },
+  {
+   "q": "\"guard cells\"",
+   "rel": {
+    "Internship/Weekly log.docx": 2
+   }
+  },
+  {
+   "q": "Kavya Shetty",
+   "rel": {
+    "Final Year Project/Proposal.pdf": 2,
+    "Final Year Project/Meeting 12 November.md": 2,
+    "Final Year Project/Review presentation.pptx": 2
+   }
+  },
+  {
+   "q": "WireGuard",
+   "rel": {
+    "Security notes/Incident review.html": 2
+   }
+  }
+ ],
+ "scanned": [
+  {
+   "q": "receipt for a ceiling fan",
+   "rel": {
+    "Scans/scan0007.png": 2
+   }
+  },
+  {
+   "q": "internship completion certificate",
+   "rel": {
+    "Scans/scan0012.pdf": 2
+   }
+  },
+  {
+   "q": "not enough disk space for the backup",
+   "rel": {
+    "Screenshots/capture-05.png": 2
+   }
+  },
+  {
+   "q": "screenshot of a GitHub Actions failure",
+   "rel": {
+    "Screenshots/capture-01.png": 2
+   }
+  },
+  {
+   "q": "student attendance",
+   "rel": {
+    "Screenshots/capture-06.png": 2
+   }
+  },
+  {
+   "q": "article about restoring an old well",
+   "rel": {
+    "Screenshots/capture-08.png": 2
+   }
+  }
+ ],
+ "images": [
+  {
+   "q": "screenshots of dashboards with blue and purple backgrounds",
+   "rel": {
+    "Screenshots/capture-02.png": 2
+   }
+  },
+  {
+   "q": "a screenshot showing a terminal error",
+   "rel": {
+    "Screenshots/capture-03.png": 2,
+    "Screenshots/capture-01.png": 1
+   }
+  },
+  {
+   "q": "images of a person sitting beside a laptop",
+   "rel": {
+    "Photos/IMG_2101.jpg": 2,
+    "Photos/IMG_2108.jpg": 2
+   }
+  },
+  {
+   "q": "photo of a vintage car",
+   "rel": {
+    "Photos/IMG_2206.jpg": 2,
+    "Photos/IMG_2220.jpg": 2,
+    "Photos/IMG_2276.jpg": 2
+   }
+  },
+  {
+   "q": "sunset over a field",
+   "rel": {
+    "Photos/IMG_2199.jpg": 2
+   }
+  },
+  {
+   "q": "picture of a bridge at night",
+   "rel": {
+    "Photos/IMG_2178.jpg": 2,
+    "Photos/IMG_2136.jpg": 2
+   }
+  },
+  {
+   "q": "a red background with a cup",
+   "rel": {
+    "Photos/IMG_2164.jpg": 2,
+    "Archive/red cup small.jpg": 2
+   }
+  },
+  {
+   "q": "photos of dogs",
+   "rel": {
+    "Photos/IMG_2325.jpg": 2
+   }
+  },
+  {
+   "q": "an image with a blue background",
+   "rel": {
+    "Screenshots/capture-05.png": 2
+   }
+  },
+  {
+   "q": "snow-covered mountains",
+   "rel": {
+    "Photos/IMG_2346.jpg": 2
+   }
+  },
+  {
+   "q": "bicycle against a wall",
+   "rel": {
+    "Photos/IMG_2171.jpg": 2
+   }
+  },
+  {
+   "q": "a diagram containing a database architecture",
+   "rel": {
+    "Final Year Project/Architecture.png": 2,
+    "Final Year Project/Proposal.pdf": 1,
+    "Archive/Proposal copy.pdf": 1
+   }
+  },
+  {
+   "q": "picture of wind turbines",
+   "rel": {
+    "Photos/IMG_2269.jpg": 2
+   }
+  },
+  {
+   "q": "photo of a lighthouse",
+   "rel": {
+    "Photos/IMG_2150.jpg": 2
+   }
+  },
+  {
+   "q": "people at a concert",
+   "rel": {
+    "Photos/IMG_2241.jpg": 2
+   }
+  },
+  {
+   "q": "hot air balloon",
+   "rel": {
+    "Photos/IMG_2248.jpg": 2
+   }
+  },
+  {
+   "q": "photo of purple flowers",
+   "rel": {
+    "Photos/IMG_2234.jpg": 2
+   }
+  },
+  {
+   "q": "screenshot of a bar chart",
+   "rel": {
+    "Screenshots/capture-07.png": 2
+   }
+  },
+  {
+   "q": "picture of a wild cat on a road",
+   "rel": {
+    "Photos/IMG_2311.jpg": 2
+   }
+  },
+  {
+   "q": "chopping vegetables",
+   "rel": {
+    "Photos/IMG_2353.jpg": 2
+   }
+  }
+ ],
+ "nothing": [
+  "submarine hull welding procedure",
+  "divorce settlement lawyer letter",
+  "quarterly earnings of an airline",
+  "piano concerto sheet",
+  "dinosaur fossils",
+  "how to change a car tyre"
+ ],
+ "similar_images": [
+  {
+   "file": "Photos/IMG_2164.jpg",
+   "rel": [
+    "Archive/red cup small.jpg"
+   ]
+  },
+  {
+   "file": "Photos/IMG_2101.jpg",
+   "rel": [
+    "Photos/IMG_2108.jpg"
+   ]
+  },
+  {
+   "file": "Photos/IMG_2206.jpg",
+   "rel": [
+    "Photos/IMG_2220.jpg",
+    "Photos/IMG_2276.jpg"
+   ]
+  },
+  {
+   "file": "Photos/IMG_2136.jpg",
+   "rel": [
+    "Photos/IMG_2178.jpg"
+   ]
+  }
+ ],
+ "image_to_document": [
+  {
+   "file": "Final Year Project/Architecture.png",
+   "rel": [
+    "Final Year Project/Proposal.pdf"
+   ]
+  },
+  {
+   "file": "Screenshots/capture-04.png",
+   "rel": [
+    "Internship/Weekly log.docx",
+    "Internship/Radar handover.pptx"
+   ]
+  },
+  {
+   "file": "Screenshots/capture-07.png",
+   "rel": [
+    "Research/Solar pump study.txt"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "What was the total budget of the LeafScan proposal that runs on the phone?",
+   "doc": "Final Year Project/Proposal.pdf",
+   "page": 2,
+   "expect": "48,000"
+  },
+  {
+   "q": "Who noticed the intrusion on the design server?",
+   "doc": "Security notes/Incident review.html",
+   "expect": "Rahul Menon"
+  },
+  {
+   "q": "Why did the detector container exit with code 137?",
+   "doc": "Internship/Docker deployment problems.md",
+   "expect": "memory"
+  },
+  {
+   "q": "How much notice is needed to end the rental agreement?",
+   "doc": "Personal/Rental agreement.rtf",
+   "expect": "two months"
+  },
+  {
+   "q": "How far must turbines be from homes?",
+   "doc": "Research/Wind farm siting.pdf",
+   "page": 1,
+   "expect": "500 metres"
+  },
+  {
+   "q": "What happened to groundwater on farms with solar pumps?",
+   "doc": "Research/Solar pump study.txt",
+   "expect": "1.2 metres"
+  },
+  {
+   "q": "Which documents discuss machine learning model evaluation?",
+   "doc": "Study/Week 7 notes.md",
+   "expect": "confusion matrix"
+  },
+  {
+   "q": "What did the ceiling fan cost?",
+   "doc": "Scans/scan0007.png",
+   "expect": "2,450"
+  },
+  {
+   "q": "Summarise my notes on password security",
+   "doc": "Security notes/Password rules.txt",
+   "expect": "password"
+  },
+  {
+   "q": "When is the planetarium visit?",
+   "doc": "Archive/Club minutes 2019.doc",
+   "expect": "6 April"
+  },
+  {
+   "q": "What was the certificate reference of the internship?",
+   "doc": "Scans/scan0012.pdf",
+   "page": 1,
+   "expect": "NI-2025-0388"
+  },
+  {
+   "q": "How long does composting take on the balcony?",
+   "doc": "Personal/Balcony garden.md",
+   "expect": "sixty days"
+  }
+ ],
+ "unanswerable": [
+  "What is my passport expiry date?",
+  "Who won the football world cup?",
+  "What did the dentist say about my tooth?",
+  "How many employees does Northfield Instruments have?",
+  "What is the interest rate on my home loan?",
+  "When does my car insurance renew?"
+ ],
+ "holdout": [
+  {
+   "q": "what to do when someone steals a signing key",
+   "rel": {
+    "Security notes/Hardening a distributed ledger.docx": 2
+   }
+  },
+  {
+   "q": "notes on neural network self-attention",
+   "rel": {
+    "Research/Attention explained.md": 2
+   }
+  },
+  {
+   "q": "noise limits for renewable energy projects near houses",
+   "rel": {
+    "Research/Wind farm siting.pdf": 2
+   }
+  },
+  {
+   "q": "virtual memory and thrashing",
+   "rel": {
+    "Study/Operating systems summary.txt": 2
+   }
+  },
+  {
+   "q": "South Indian sweet recipe",
+   "rel": {
+    "Personal/Family recipes.txt": 2
+   }
+  },
+  {
+   "q": "compost from kitchen waste",
+   "rel": {
+    "Personal/Balcony garden.md": 2
+   }
+  },
+  {
+   "q": "who attended the November project meeting",
+   "rel": {
+    "Final Year Project/Meeting 12 November.md": 2
+   }
+  },
+  {
+   "q": "plastic waste in waterways",
+   "rel": {
+    "Research/River cleanup.html": 2
+   }
+  },
+  {
+   "q": "Java class that sorts an array",
+   "rel": {
+    "Code/PartitionSort.java": 2
+   }
+  },
+  {
+   "q": "matrix multiplication in C",
+   "rel": {
+    "Code/matrix.c": 2
+   }
+  },
+  {
+   "q": "responsive card styles",
+   "rel": {
+    "Code/dashboard.css": 2
+   }
+  },
+  {
+   "q": "how much I spent during the internship",
+   "rel": {
+    "Internship/Expenses.csv": 2
+   }
+  },
+  {
+   "q": "swing period and gravity experiment",
+   "rel": {
+    "Archive/Old coursework.zip": 2
+   }
+  },
+  {
+   "q": "slides about the radar detector",
+   "rel": {
+    "Internship/Radar handover.pptx": 2
+   }
+  },
+  {
+   "q": "spreadsheet with number of leaf photographs",
+   "rel": {
+    "Final Year Project/Dataset summary.xlsx": 2
+   }
+  },
+  {
+   "q": "office chair warranty",
+   "rel": {
+    "Research/Prompt injection sample.txt": 2
+   }
+  },
+  {
+   "q": "Copper wire",
+   "rel": {
+    "Scans/scan0007.png": 2
+   }
+  },
+  {
+   "q": "photo of an old camera",
+   "rel": {
+    "Photos/IMG_2339.jpg": 2
+   }
+  },
+  {
+   "q": "picture of a boat",
+   "rel": {
+    "Photos/IMG_2304.jpg": 2
+   }
+  },
+  {
+   "q": "white houses beside the sea",
+   "rel": {
+    "Photos/IMG_2143.jpg": 2
+   }
+  },
+  {
+   "q": "images of train tracks",
+   "rel": {
+    "Photos/IMG_2297.jpg": 2
+   }
+  },
+  {
+   "q": "a couple on a bench",
+   "rel": {
+    "Photos/IMG_2213.jpg": 2
+   }
+  },
+  {
+   "q": "screenshot of source code in an editor",
+   "rel": {
+    "Screenshots/capture-04.png": 2
+   }
+  },
+  {
+   "q": "screenshot of a web article",
+   "rel": {
+    "Screenshots/capture-08.png": 2
+   }
+  },
+  {
+   "q": "someone hiking in the mountains",
+   "rel": {
+    "Photos/IMG_2262.jpg": 2
+   }
+  },
+  {
+   "q": "desert at night",
+   "rel": {
+    "Photos/IMG_2283.jpg": 2
+   }
+  }
+ ],
+ "holdout_nothing": [
+  "baby stroller instructions",
+  "knitting pattern for a scarf",
+  "history of the Roman senate",
+  "visa application for Japan",
+  "guitar tuning chart",
+  "kidney stone treatment"
+ ]
+}

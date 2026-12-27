@@ -1,0 +1,11 @@
+**
+!backend/mindsearch
+!backend/requirements.lock
+!frontend
+frontend/node_modules
+frontend/dist
+frontend/e2e
+frontend/tests
+frontend/test-results
+frontend/playwright-report
+**/__pycache__

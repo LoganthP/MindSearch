@@ -1,0 +1,5 @@
+When a planet crosses in front of its star the light dips by a fraction of a percent. The depth of the dip gives the size of the planet compared with the star, and the time between dips gives its year.
+
+A Jupiter blocks about one percent of a Sun-like star. An Earth blocks less than one part in ten thousand, which is why space telescopes such as Kepler and TESS are needed: air makes stars flicker more than that.
+
+False alarms are common. Two stars that eclipse each other make a V-shaped dip, while a planet makes a flat-bottomed one. Measuring the wobble of the star confirms the mass.

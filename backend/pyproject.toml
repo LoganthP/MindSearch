@@ -1,0 +1,34 @@
+[project]
+name = "mindsearch"
+version = "1.2.0"
+description = "Local-first semantic desktop search engine"
+requires-python = ">=3.11"
+dependencies = [
+  "keyring>=25", "fastapi>=0.115", "uvicorn[standard]>=0.30", "pydantic>=2.7", "pydantic-settings>=2.3",
+  "python-multipart>=0.0.9", "httpx>=0.27",
+  "lancedb>=0.20", "pyarrow>=16", "numpy>=1.26", "onnxruntime>=1.18", "tokenizers>=0.20,<1", "scikit-learn>=1.4",
+  "pymupdf>=1.24", "python-docx>=1.1", "python-pptx>=1.0", "openpyxl>=3.1", "xlrd>=2.0.1", "olefile>=0.47",
+  "striprtf>=0.0.26", "beautifulsoup4>=4.12", "lxml>=5", "defusedxml>=0.7", "charset-normalizer>=3.3",
+  "pillow>=10.3", "pytesseract>=0.3.10", "trafilatura>=2", "watchdog>=4", "psutil>=5.9", "tzdata",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "reportlab>=4"]
+
+[project.scripts]
+mindsearch = "mindsearch.__main__:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["mindsearch*"]
+
+[tool.setuptools.package-data]
+mindsearch = ["migrations/*.sql"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["models: needs the local ONNX models to be downloaded"]
+filterwarnings = ["ignore::DeprecationWarning"]

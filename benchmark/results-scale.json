@@ -1,0 +1,20 @@
+{
+ "files": 2500,
+ "text_mb": 5.6,
+ "indexing": {
+  "files": 2500,
+  "seconds": 893.7,
+  "files_per_second": 2.8,
+  "peak_server_mb": 829,
+  "peak_workers_mb": 85,
+  "searchable_after_seconds": 232.2
+ },
+ "passages": 6540,
+ "disk_mb": 46,
+ "search_ms": {
+  "median": 288,
+  "slowest": 388
+ },
+ "exact_reference_found_first": 1.0,
+ "check_unchanged_seconds": 0.07
+}

@@ -1,0 +1,285 @@
+annotated-doc==0.0.7
+    # via fastapi
+annotated-types==0.8.0
+    # via pydantic
+anyio==4.16.0
+    # via
+    #   fastapi
+    #   httpx
+    #   httpx2
+    #   starlette
+    #   watchfiles
+beautifulsoup4==4.15.0
+    # via mindsearch (pyproject.toml)
+certifi==2026.11.20
+    # via
+    #   httpcore
+    #   httpx
+    #   trafilatura
+charset-normalizer==3.5.3
+    # via
+    #   mindsearch (pyproject.toml)
+    #   htmldate
+    #   trafilatura
+click==8.5.1
+    # via
+    #   huggingface-hub
+    #   uvicorn
+cloudpickle==3.1.3
+    # via joblib
+colorama==0.4.6 ; sys_platform == 'win32'
+    # via tqdm
+courlan==1.5.0
+    # via trafilatura
+dateparser==1.5.1
+    # via htmldate
+defusedxml==0.7.1
+    # via mindsearch (pyproject.toml)
+deprecation==2.1.0
+    # via lancedb
+et-xmlfile==2.0.0
+    # via openpyxl
+fastapi==0.168.5
+    # via mindsearch (pyproject.toml)
+filelock==4.7.0
+    # via huggingface-hub
+flatbuffers==26.12.11
+    # via onnxruntime
+fsspec==2026.9.0
+    # via huggingface-hub
+h11==0.16.0
+    # via
+    #   httpcore
+    #   httpcore2
+    #   uvicorn
+hf-xet==1.8.2 ; platform_machine == 'AMD64' or platform_machine == 'ARM64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'
+    # via huggingface-hub
+htmldate==1.11.0
+    # via trafilatura
+httpcore==1.0.9
+    # via httpx
+httpcore2==2.18.2 ; sys_platform != 'emscripten'
+    # via httpx2
+httptools==0.9.0
+    # via uvicorn
+httpx==0.29.0
+    # via mindsearch (pyproject.toml)
+httpx2==2.18.2
+    # via huggingface-hub
+httpx2-jsfetch==1.0 ; python_full_version >= '3.12' and sys_platform == 'emscripten'
+    # via httpx2
+huggingface-hub==2.8.0
+    # via tokenizers
+idna==3.22
+    # via
+    #   anyio
+    #   httpx
+    #   httpx2
+joblib==1.6.0
+    # via scikit-learn
+lance-namespace==0.13.0
+    # via lancedb
+lance-namespace-urllib3-client==0.13.0
+    # via lance-namespace
+lancedb==0.42.1
+    # via mindsearch (pyproject.toml)
+lxml==6.2.1
+    # via
+    #   mindsearch (pyproject.toml)
+    #   htmldate
+    #   python-docx
+    #   python-pptx
+    #   trafilatura
+narwhals==2.31.0
+    # via scikit-learn
+networkx==3.6.1 ; python_full_version < '3.12'
+    # via pymupdf
+networkx==3.7 ; python_full_version >= '3.12'
+    # via pymupdf
+numpy==2.4.6 ; python_full_version < '3.12'
+    # via
+    #   mindsearch (pyproject.toml)
+    #   lancedb
+    #   onnxruntime
+    #   pymupdf
+    #   scikit-learn
+    #   scipy
+numpy==2.5.5 ; python_full_version >= '3.12'
+    # via
+    #   mindsearch (pyproject.toml)
+    #   lancedb
+    #   onnxruntime
+    #   pymupdf
+    #   scikit-learn
+    #   scipy
+olefile==0.47
+    # via mindsearch (pyproject.toml)
+onnxruntime==1.32.0
+    # via
+    #   mindsearch (pyproject.toml)
+    #   pymupdf
+openpyxl==3.1.5
+    # via mindsearch (pyproject.toml)
+opentelemetry-api==1.46.2
+    # via fastapi
+overrides==7.7.0 ; python_full_version < '3.12'
+    # via lancedb
+packaging==26.4
+    # via
+    #   deprecation
+    #   huggingface-hub
+    #   lancedb
+    #   onnxruntime
+    #   pytesseract
+pillow==13.0.0
+    # via
+    #   mindsearch (pyproject.toml)
+    #   pytesseract
+    #   python-pptx
+protobuf==7.37.1
+    # via onnxruntime
+psutil==7.2.2
+    # via
+    #   mindsearch (pyproject.toml)
+    #   pymupdf
+pyarrow==27.0.0
+    # via
+    #   mindsearch (pyproject.toml)
+    #   lancedb
+pydantic==2.14.4
+    # via
+    #   mindsearch (pyproject.toml)
+    #   fastapi
+    #   lance-namespace-urllib3-client
+    #   lancedb
+    #   pydantic-settings
+pydantic-core==2.50.5
+    # via pydantic
+pydantic-settings==2.16.4
+    # via mindsearch (pyproject.toml)
+pymupdf==2.3
+    # via
+    #   mindsearch (pyproject.toml)
+    #   pymupdf-layout
+    #   pymupdf4llm
+pymupdf-layout==2.3
+    # via
+    #   pymupdf
+    #   pymupdf4llm
+pymupdf4llm==2.3
+    # via
+    #   pymupdf
+    #   pymupdf-layout
+pytesseract==0.3.13
+    # via mindsearch (pyproject.toml)
+python-dateutil==4.0.0
+    # via
+    #   dateparser
+    #   htmldate
+    #   lance-namespace-urllib3-client
+python-docx==1.2.0
+    # via mindsearch (pyproject.toml)
+python-dotenv==1.2.4
+    # via
+    #   pydantic-settings
+    #   uvicorn
+python-multipart==0.0.37
+    # via mindsearch (pyproject.toml)
+python-pptx==1.0.2
+    # via mindsearch (pyproject.toml)
+pytz==2026.6
+    # via dateparser
+pyyaml==6.0.5
+    # via
+    #   huggingface-hub
+    #   pymupdf
+    #   uvicorn
+regex==2026.12.25
+    # via dateparser
+scikit-learn==1.9.1 ; python_full_version < '3.12'
+    # via mindsearch (pyproject.toml)
+scikit-learn==1.10.0 ; python_full_version >= '3.12'
+    # via mindsearch (pyproject.toml)
+scipy==1.17.1 ; python_full_version < '3.12'
+    # via scikit-learn
+scipy==1.18.1 ; python_full_version >= '3.12'
+    # via scikit-learn
+soupsieve==2.10 ; python_full_version < '3.11.5'
+    # via beautifulsoup4
+soupsieve==4.1.6 ; python_full_version >= '3.11.5'
+    # via beautifulsoup4
+starlette==1.11.2
+    # via fastapi
+striprtf==0.0.35
+    # via mindsearch (pyproject.toml)
+tabulate==0.10.0
+    # via pymupdf
+threadpoolctl==3.8.0
+    # via scikit-learn
+tokenizers==0.23.3
+    # via mindsearch (pyproject.toml)
+tqdm==4.70.2
+    # via
+    #   huggingface-hub
+    #   lancedb
+trafilatura==2.4.0
+    # via mindsearch (pyproject.toml)
+truststore==0.10.5 ; sys_platform != 'emscripten'
+    # via
+    #   httpcore2
+    #   httpx2
+typing-extensions==4.16.0
+    # via
+    #   anyio
+    #   beautifulsoup4
+    #   fastapi
+    #   httpx2
+    #   huggingface-hub
+    #   lance-namespace-urllib3-client
+    #   opentelemetry-api
+    #   pydantic
+    #   pydantic-core
+    #   pydantic-settings
+    #   python-docx
+    #   python-pptx
+    #   starlette
+    #   typing-inspection
+typing-inspection==0.4.5
+    # via
+    #   fastapi
+    #   pydantic
+    #   pydantic-settings
+tzdata==2026.6
+    # via
+    #   mindsearch (pyproject.toml)
+    #   python-dateutil
+    #   tzlocal
+tzlocal==5.4.5
+    # via dateparser
+urllib3==2.8.1
+    # via
+    #   courlan
+    #   htmldate
+    #   lance-namespace-urllib3-client
+    #   trafilatura
+uvicorn==0.58.0
+    # via mindsearch (pyproject.toml)
+uvloop==0.24.0 ; platform_python_implementation != 'PyPy' and sys_platform != 'cygwin' and sys_platform != 'win32'
+    # via uvicorn
+watchdog==7.1.1
+    # via mindsearch (pyproject.toml)
+watchfiles==1.3.0
+    # via uvicorn
+websockets==17.4
+    # via uvicorn
+xlrd==2.0.2
+    # via mindsearch (pyproject.toml)
+xlsxwriter==3.3.7
+    # via python-pptx
+
+keyring==25.7.0
+jaraco.classes==3.4.0
+jaraco.context==6.1.2
+jaraco.functools==4.6.0
+more-itertools==11.2.1
+pywin32-ctypes==0.2.3 ; sys_platform == "win32"

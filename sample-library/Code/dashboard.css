@@ -1,0 +1,19 @@
+/* Cards on the monitoring dashboard */
+:root {
+  --accent: #5b5bd6;
+}
+
+.card {
+  display: grid;
+  gap: 12px;
+  border-radius: 14px;
+  background: white;
+}
+
+.card--alert {
+  border-left: 4px solid crimson;
+}
+
+@media (max-width: 640px) {
+  .card { padding: 12px; }
+}

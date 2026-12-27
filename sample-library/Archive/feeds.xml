@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<feeds>
+  <feed title="Campus notices" url="https://example.edu/notices"/>
+  <feed title="Astronomy picture" url="https://example.org/sky"/>
+</feeds>

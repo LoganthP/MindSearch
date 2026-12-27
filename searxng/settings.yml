@@ -1,0 +1,63 @@
+# Settings for the private SearXNG that MindSearch asks for web results.
+# Only MindSearch can reach it: docker-compose.yml publishes no port for it.
+# All options: https://docs.searxng.org/admin/settings/
+use_default_settings: true
+
+general:
+  instance_name: "MindSearch web search"
+  enable_metrics: false
+
+search:
+  safe_search: 1
+  autocomplete: "duckduckgo"
+  # MindSearch reads JSON. Nothing else is needed.
+  formats:
+    - html
+    - json
+  # Wait less after an engine refuses, because only you use this.
+  suspended_times:
+    SearxEngineAccessDenied: 900
+    SearxEngineCaptcha: 1800
+    SearxEngineTooManyRequests: 600
+
+server:
+  # The secret key is made anew at every start, see docker-compose.yml.
+  limiter: false
+  image_proxy: false
+  method: "GET"
+
+outgoing:
+  request_timeout: 4.0
+  max_request_timeout: 6.0
+  # Do not tell websites which search led to them.
+  enable_http2: true
+
+engines:
+  # Kept off by default in SearXNG, useful here.
+  - name: bing
+    disabled: false
+  - name: bing images
+    disabled: false
+  - name: bing news
+    disabled: false
+  - name: bing videos
+    disabled: false
+  - name: crossref
+    disabled: false
+  - name: mdn
+    disabled: false
+  - name: github
+    disabled: false
+  - name: stackoverflow
+    disabled: false
+  - name: semantic scholar
+    disabled: false
+  - name: openalex
+    disabled: false
+  # Slow or empty for most people.
+  - name: openairedatasets
+    disabled: true
+  - name: wikinews
+    disabled: true
+  - name: reuters
+    disabled: true
