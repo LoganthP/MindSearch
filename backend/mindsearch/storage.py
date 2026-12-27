@@ -163,7 +163,10 @@ class Storage:
             ok = bool(ident and ident[0] == row["uid"])
         except (OSError, subprocess.SubprocessError, ValueError, plistlib.InvalidFileException):
             ok = False
-        self._valid_cache[key] = (now + 2.0, ok)
+        # A different disk can occupy the same mount immediately after a swap.
+        # Only reuse expensive diskutil checks on internal macOS volumes.
+        if ok and ident[2] == "Internal":
+            self._valid_cache[key] = (now + 2.0, ok)
         return ok
 
     def configure(self, enabled=None, uid=None, excluded=None):
