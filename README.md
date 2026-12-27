@@ -2,6 +2,8 @@
 
 <img src="assets/banner.svg" alt="MindSearch. Find anything you have saved, by describing it." width="100%"/>
 
+<p><a href="https://loganthp.github.io/MindSearch/">Website</a> · <a href="https://github.com/LoganthP/MindSearch/releases/latest/download/MindSearch-Setup.exe">Download for Windows (x64)</a> · <a href="https://github.com/LoganthP/MindSearch/releases">All releases</a></p>
+
 <a href="#-quick-start">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=5893FF&center=true&vCenter=true&width=820&lines=Search+your+files+by+what+they+mean.;Describe+a+photo+and+find+it.;Ask+a+question%2C+get+the+page+it+came+from.;Walk+through+your+files+in+3D.;The+index+stays+on+your+computer." alt="Search by meaning, find photos by description, ask with sources, explore in 3D"/>
 </a>
@@ -484,7 +486,7 @@ You will find the installer in `desktop/src-tauri/target/release/bundle`, under 
 | `--windows-from-linux` | Builds the Windows installer on Linux |
 | `TESSERACT_DIR` (variable) | Folder of a Tesseract to include |
 
-**On GitHub:** both workflows in [`.github/workflows`](.github/workflows) run by hand from the **Actions** tab, or when you push a tag such as `v1.2.0`. The installers are attached to the run as artifacts. Publishing them under Releases is a separate step.
+**On GitHub:** both workflows in [`.github/workflows`](.github/workflows) run by hand from the **Actions** tab, or when you push a tag such as `v1.2.0`. The installers are attached to the run as artifacts. To publish a new Windows version, run **MindSearch windows** on `main` with **Publish Windows release** checked. This creates a release for the version in `desktop/src-tauri/tauri.conf.json` after tests and packaging succeed. Existing versions are preserved.
 
 > [!WARNING]
 > The installers are not signed, so Windows SmartScreen or macOS Gatekeeper may warn. The macOS build has not been tested on a Mac yet. What has been checked is in [docs/DESKTOP_VERIFICATION.md](docs/DESKTOP_VERIFICATION.md).
