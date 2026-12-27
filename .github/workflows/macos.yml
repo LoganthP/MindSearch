@@ -40,7 +40,8 @@ jobs:
         with:
           name: MindSearch-intel-requirements
           path: backend/requirements.lock
-      - run: uv pip install --system --only-binary :all: -r requirements.lock pytest reportlab
+      - run: |
+          uv pip install --system --only-binary :all: -r requirements.lock pytest reportlab
         working-directory: backend
       - run: python -m pytest -q
         working-directory: backend
