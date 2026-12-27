@@ -7,6 +7,7 @@ import { ArrowDownWideNarrow, Bookmark, Download, Eye, History, Library, Shapes,
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
+import { FirstLaunchTour, shouldShowFirstLaunch } from "@/components/FirstLaunchTour";
 import { ExportDialog, type ExportRequest } from "@/components/ExportDialog";
 import { Logo } from "@/components/Shell";
 import { useFileActions } from "@/components/actions";
@@ -247,14 +248,16 @@ function Welcome() {
   const { start, dialog } = useAddFolder();
   const go = useNavigate();
   const [words, setWords] = useState("");
+  const [tour, setTour] = useState(() => Boolean(window.__TAURI__) && shouldShowFirstLaunch());
   return (
     <div className="mx-auto flex max-w-[740px] flex-col gap-5 px-5 pt-[5vh] pb-10">
-      <div className="flex items-start gap-4">
+      <div className="flex flex-wrap items-start gap-4">
         <div className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl border border-line bg-surface shadow-lift"><Logo size={38} /></div>
-        <div>
+        <div className="min-w-0 flex-1">
           <h1 className="text-[28px] leading-tight font-bold tracking-[-0.025em]">Welcome to MindSearch</h1>
           <p className="muted mt-1.5 text-[14.5px]">Find anything you have saved — by describing it. Your documents, images and code stay private on this computer.</p>
         </div>
+        <button className="btn shrink-0" onClick={() => setTour(true)}>Quick tour</button>
       </div>
       <div className="grid gap-2.5 sm:grid-cols-3">
         <div className="panel p-3.5"><HardDrive size={16} className="text-cyan" /><h2 className="mt-2 text-[13px] font-semibold">Private local search</h2><p className="faint mt-1 text-[12px]">Instant full-text and semantic indexing across PDFs, Office files, images, code and archives.</p></div>
@@ -265,6 +268,7 @@ function Welcome() {
       <Storage/><section className="panel p-5"><h2 className="h2">{window.__TAURI__ ? "Add individual files or folders" : "Choose your first folder"}</h2><p className="muted mt-1 mb-4 text-[13.5px]">Documents or a project folder is a good start. You can add more, pause or remove folders at any time.</p><AddFiles/> <button className="btn" onClick={start}><FolderPlus size={15} />Add a folder</button></section>
       <ModelConsent />
       {dialog}
+      <FirstLaunchTour open={tour} onClose={() => setTour(false)} />
     </div>
   );
 }

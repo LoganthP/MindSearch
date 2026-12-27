@@ -5,6 +5,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { ModelProgress, useModels } from "@/components/Setup";
 import { useFileActions } from "@/components/actions";
+import { FirstLaunchTour } from "@/components/FirstLaunchTour";
 import { Logo } from "@/components/Shell";
 import { Backups } from "@/components/IndexCare";
 import { LANGUAGE_CODES, languageName, REGION_CODES, regionName } from "@/components/Web";
@@ -276,13 +277,14 @@ function Performance({ s }: { s: Settings }) {
 
 function About() {
   const app = useApp();
+  const [tour, setTour] = useState(false);
   return <>
     <section className="panel flex flex-wrap items-center gap-4 px-4 py-4">
       <div className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl border border-line bg-sunken/70"><Logo size={38} /></div>
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-center gap-2">
           <h2 className="text-[18px] font-bold tracking-[-0.015em]">MindSearch</h2>
-          <span className="chip !h-5 font-mono text-[11px]">v{app?.version ?? "1.2.1"}</span>
+          <span className="chip !h-5 font-mono text-[11px]">v{app?.version ?? "1.2.2"}</span>
         </div>
         <p className="muted mt-0.5 text-[13px]">Local AI knowledge discovery and universal desktop search. Running {app?.mode === "docker" ? "in Docker" : "on this computer"}, with no account and no telemetry.</p>
         <div className="mt-2 flex flex-wrap gap-1.5 text-[11.5px]">
@@ -291,7 +293,9 @@ function About() {
           <span className="chip !h-5">Windows &amp; macOS</span>
         </div>
       </div>
+      <button className="btn shrink-0" onClick={() => setTour(true)}>Quick tour</button>
     </section>
     <Block title="File types it reads">{Object.entries(app?.categories ?? {}).map(([k, v]) => <Row key={k} label={k[0].toUpperCase() + k.slice(1)}><span className="muted block max-w-[460px] text-right text-[13px]">{v.map((x) => x.slice(1)).join(", ")}</span></Row>)}</Block>
+    <FirstLaunchTour open={tour} onClose={() => setTour(false)} />
   </>;
 }

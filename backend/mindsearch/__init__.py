@@ -2,7 +2,7 @@
 
 import os
 
-__version__ = "1.2.1"
+__version__ = "1.2.2"
 
 # Libraries used here can report usage to their makers unless told not to.
 # ONNX Runtime, for one, sends a description of the computer to Microsoft. This
