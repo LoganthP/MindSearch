@@ -34,6 +34,9 @@ class VectorStore:
         return f"{space}__{re.sub(r'[^A-Za-z0-9_-]', '_', model)}"
 
     def _names(self) -> list[str]:
+        # Intel macOS wheels for LanceDB 0.25 expose the older API.
+        if not hasattr(self.db, "list_tables"):
+            return list(self.db.table_names())
         res = self.db.list_tables()
         return list(getattr(res, "tables", res))
 

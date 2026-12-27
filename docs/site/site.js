@@ -92,16 +92,11 @@ const PAGES = [
 {
   const REPO = "LoganthP/MindSearch", button = $("download"), label = button.querySelector("span"), note = $("download-note");
   fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { accept: "application/vnd.github+json" } }).then(async (r) => {
-    if (r.status === 404) {
-      button.href = `https://github.com/${REPO}#-quick-start`; label.textContent = "Get it from GitHub";
-      note.textContent = "The Windows installer is not published yet. Until it is, you can run MindSearch from its source.";
-      document.querySelector(".get details").open = true; return;
-    }
-    const rel = r.ok && await r.json(), file = rel && rel.assets.find((a) => /\.exe$/i.test(a.name));
+    const rel = r.ok && await r.json(), file = rel && rel.assets.find((a) => a.name === "MindSearch-Setup.exe");
     if (!file) return;
-    label.textContent = "Download for Windows"; button.href = file.browser_download_url;
+    label.textContent = "Download for Windows";
     note.textContent = `Version ${rel.tag_name.replace(/^v/, "")}, ${Math.round(file.size / 1e6)} MB. For Windows 10 and 11, 64-bit. The installer is not signed, so Windows may ask you to confirm.`;
-    for (const a of document.querySelectorAll("[data-get]")) { a.textContent = "Download for Windows"; a.href = file.browser_download_url; }
+    for (const a of document.querySelectorAll("[data-get]")) { a.textContent = "Download for Windows"; }
   }).catch(() => {});
   $("copy").addEventListener("click", async (e) => { const b = e.currentTarget; try { await navigator.clipboard.writeText($("code").textContent); b.textContent = "Copied"; } catch { getSelection().selectAllChildren($("code")); b.textContent = "Selected"; } setTimeout(() => (b.textContent = "Copy"), 1800); });
 }
