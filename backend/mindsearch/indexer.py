@@ -43,7 +43,7 @@ UNFINISHED = re.compile(r"\.(?:tmp|temp|part|partial|crdownload|download|swp|swo
 STAGES = ("discover", "read", "recognise", "understand", "store", "connect")
 
 
-LOCKED = "Another program is using this file, or MindSearch may not read it"
+LOCKED = "Another program is using this file, or MindSearch lacks permission to read it"
 TROUBLE = {"read": "could not be read", "store": "could not be stored", "understand": "have no meaning index yet", "connect": "could not be linked"}
 
 
@@ -789,7 +789,15 @@ class Indexer:
                             progress = Path(self._progress.name) / str(row["id"])
                             progress.unlink(missing_ok=True)
                             options.progress_path = str(progress)
-                        fut = self._executor().submit(worker.work, row["path"], sha, options, str(self.core.env.thumbs_path))
+                        try:
+                            fut = self._executor().submit(worker.work, row["path"], sha, options, str(self.core.env.thumbs_path))
+                        except BrokenProcessPool:
+                            # A parser can die between submissions. Drain the broken
+                            # futures below so their files are retried individually.
+                            if futures:
+                                break
+                            self._kill_pool()
+                            raise
                         futures[fut] = (row, sha, time.monotonic())
                         self.current[row["id"]] = {"id": row["id"], "name": row["name"], "category": row["category"], "size": row["size"], "started": started}
                         if not self.folder or self.folder["id"] != row["folder_id"]:
