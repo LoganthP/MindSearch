@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="msm-l" x1="22" y1="98" x2="64" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="55%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="msm-r" x1="64" y1="38" x2="106" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="msm-arc" x1="22" y1="36" x2="106" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <path d="M22 42 Q64 20 106 42" stroke="url(#msm-arc)" stroke-opacity="0.4" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M22 98 L64 78 L106 98" stroke="#60a5fa" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22 98 V42 L64 80" stroke="url(#msm-l)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M106 98 V42 L64 80" stroke="url(#msm-r)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 23 L76 35 L64 47 L52 35 Z" fill="none" stroke="url(#msm-arc)" stroke-width="4.2" stroke-linejoin="round"/>
+  <circle cx="64" cy="35" r="4.5" fill="#22d3ee"/>
+  <circle cx="22" cy="42" r="5.5" fill="#06b6d4"/>
+  <circle cx="106" cy="42" r="5.5" fill="#8b5cf6"/>
+  <circle cx="64" cy="80" r="5.2" fill="#3b82f6"/>
+</svg>

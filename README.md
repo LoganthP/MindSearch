@@ -663,6 +663,7 @@ cd frontend; npm ci; npm run build; cd ..
 | **How it works** | [Architecture](docs/ARCHITECTURE.md), [3D graph](docs/MINDSEARCH_3D_GRAPH.md), [Web search](docs/WEB_SEARCH_RELIABILITY.md), [Export](docs/MINDSEARCH_EXPORT_IMPLEMENTATION.md) |
 | **Evidence** | [Functional tests](docs/MINDSEARCH_FUNCTIONAL_TEST_REPORT.md), [Indexing speed](docs/INDEXING_PERFORMANCE_FIX.md), [Release report](docs/MINDSEARCH_FINAL_RELEASE_REPORT.md) |
 | **What changed** | [Changelog](docs/MINDSEARCH_CHANGELOG.md) |
+| **Brand assets** | [Branding](branding/README.md) (`v1.2.1` geometric M-aperture identity, icons & NSIS artwork) |
 
 Some documents have a part about an earlier version that ran in Docker. That way of running it is no longer in this repository.
 

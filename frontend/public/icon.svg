@@ -1,1 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#151b2c"/><g stroke-width="4" stroke-linecap="round" stroke="#5a678c"><path d="M14 26v12M22 22v20"/></g><path d="M30 14v36" stroke="#3fd0ea" stroke-width="5" stroke-linecap="round"/><g stroke-width="4" stroke-linecap="round" stroke="#5a678c"><path d="M46 24v16"/></g><path d="M38 19v26" stroke="#9d8cff" stroke-width="4" stroke-linecap="round"/><path d="M54 28v8" stroke="#5a678c" stroke-width="4" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="ms-bg" x1="10" y1="6" x2="118" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111a2e"/>
+      <stop offset="50%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </linearGradient>
+    <radialGradient id="ms-glow-c" cx="26" cy="22" r="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ms-glow-v" cx="104" cy="106" r="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ms-ap-glow" cx="64" cy="40" r="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ms-rim" x1="4" y1="4" x2="124" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="ms-m-l" x1="28" y1="96" x2="64" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="55%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="ms-m-r" x1="64" y1="42" x2="100" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="ms-arc" x1="24" y1="36" x2="104" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Squircle tile -->
+  <rect x="4" y="4" width="120" height="120" rx="29" fill="url(#ms-bg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="29" fill="url(#ms-glow-c)"/>
+  <rect x="4" y="4" width="120" height="120" rx="29" fill="url(#ms-glow-v)"/>
+  <rect x="5" y="5" width="118" height="118" rx="28" stroke="url(#ms-rim)" stroke-width="1.8"/>
+
+  <!-- Soft ambient halo behind the search aperture -->
+  <circle cx="64" cy="40" r="24" fill="url(#ms-ap-glow)"/>
+
+  <!-- Subtle outer orbital arc -->
+  <circle cx="64" cy="64" r="44" stroke="#60a5fa" stroke-opacity="0.14" stroke-width="1.4" stroke-dasharray="3 6"/>
+
+  <!-- Delicate knowledge links connecting M pillars & apex -->
+  <path d="M29 44 Q64 26 99 44" stroke="url(#ms-arc)" stroke-opacity="0.34" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M29 92 L64 75 L99 92" stroke="#60a5fa" stroke-opacity="0.24" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Sleek geometric M ribbon -->
+  <path d="M29 92 V44 L64 76" stroke="url(#ms-m-l)" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M99 92 V44 L64 76" stroke="url(#ms-m-r)" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Refined 4-facet search aperture diamond ring in upper notch -->
+  <path d="M64 29 L74.5 39.5 L64 50 L53.5 39.5 Z" fill="#0b1120" stroke="url(#ms-arc)" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="64" cy="39.5" r="3.6" fill="#67e8f9"/>
+
+  <!-- Interconnected knowledge nodes (clean, crisp proportions) -->
+  <circle cx="29" cy="44" r="5" fill="#22d3ee" stroke="#0b1120" stroke-width="2"/>
+  <circle cx="99" cy="44" r="5" fill="#a78bfa" stroke="#0b1120" stroke-width="2"/>
+  <circle cx="64" cy="76" r="4.6" fill="#60a5fa" stroke="#0b1120" stroke-width="2"/>
+  <circle cx="29" cy="92" r="3.4" fill="#06b6d4" stroke="#0b1120" stroke-width="1.6"/>
+  <circle cx="99" cy="92" r="3.4" fill="#8b5cf6" stroke="#0b1120" stroke-width="1.6"/>
+</svg>

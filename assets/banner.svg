@@ -4,13 +4,18 @@
 <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3ad4f0" stop-opacity="0"/><stop offset="1" stop-color="#3ad4f0" stop-opacity=".3"/></linearGradient>
 <clipPath id="ty"><rect x="640" y="50" width="420" height="50"><animate attributeName="width" values="0;0;420;420;0" keyTimes="0.000;0.030;0.240;0.960;1.000" dur="11s" repeatCount="indefinite"/></rect></clipPath></defs>
 <rect width="1200" height="360" rx="20" fill="url(#bg)"/><ellipse cx="880" cy="190" rx="380" ry="200" fill="url(#g1)"/>
-<g transform="translate(72 84)">
-<rect x="0" y="21.0" width="7" height="18" rx="3.5" fill="#5a678c"><animate attributeName="height" values="18;9.9;18" keyTimes="0.000;0.500;1.000" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="21.0;25.05;21.0" keyTimes="0.000;0.500;1.000" dur="2.4s" repeatCount="indefinite"/></rect>
-<rect x="13" y="14.0" width="7" height="32" rx="3.5" fill="#5a678c"><animate attributeName="height" values="32;17.6;32" keyTimes="0.000;0.500;1.000" dur="2.6999999999999997s" repeatCount="indefinite"/><animate attributeName="y" values="14.0;21.2;14.0" keyTimes="0.000;0.500;1.000" dur="2.6999999999999997s" repeatCount="indefinite"/></rect>
-<rect x="26" y="2.0" width="7" height="56" rx="3.5" fill="#3ad4f0"><animate attributeName="height" values="56;30.800000000000004;56" keyTimes="0.000;0.500;1.000" dur="3.0s" repeatCount="indefinite"/><animate attributeName="y" values="2.0;14.599999999999998;2.0" keyTimes="0.000;0.500;1.000" dur="3.0s" repeatCount="indefinite"/></rect>
-<rect x="39" y="9.0" width="7" height="42" rx="3.5" fill="#a796ff"><animate attributeName="height" values="42;23.1;42" keyTimes="0.000;0.500;1.000" dur="3.3s" repeatCount="indefinite"/><animate attributeName="y" values="9.0;18.45;9.0" keyTimes="0.000;0.500;1.000" dur="3.3s" repeatCount="indefinite"/></rect>
-<rect x="52" y="17.0" width="7" height="26" rx="3.5" fill="#5a678c"><animate attributeName="height" values="26;14.3;26" keyTimes="0.000;0.500;1.000" dur="3.5999999999999996s" repeatCount="indefinite"/><animate attributeName="y" values="17.0;22.85;17.0" keyTimes="0.000;0.500;1.000" dur="3.5999999999999996s" repeatCount="indefinite"/></rect>
-<rect x="65" y="23.0" width="7" height="14" rx="3.5" fill="#5a678c"><animate attributeName="height" values="14;7.700000000000001;14" keyTimes="0.000;0.500;1.000" dur="3.9s" repeatCount="indefinite"/><animate attributeName="y" values="23.0;26.15;23.0" keyTimes="0.000;0.500;1.000" dur="3.9s" repeatCount="indefinite"/></rect>
+<g transform="translate(68 62) scale(0.72)">
+  <rect x="4" y="4" width="120" height="120" rx="29" fill="#0b1120" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="2"/>
+  <circle cx="64" cy="64" r="44" stroke="#60a5fa" stroke-opacity="0.18" stroke-width="1.6" stroke-dasharray="3 6"/>
+  <path d="M29 44 Q64 26 99 44" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+  <path d="M29 92 L64 75 L99 92" stroke="#60a5fa" stroke-opacity="0.28" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M29 92 V44 L64 76" stroke="#22d3ee" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M99 92 V44 L64 76" stroke="#a78bfa" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 29 L74.5 39.5 L64 50 L53.5 39.5 Z" fill="#0b1120" stroke="#60a5fa" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="64" cy="39.5" r="3.6" fill="#67e8f9"/>
+  <circle cx="29" cy="44" r="5" fill="#22d3ee" stroke="#0b1120" stroke-width="2"/>
+  <circle cx="99" cy="44" r="5" fill="#a78bfa" stroke="#0b1120" stroke-width="2"/>
+  <circle cx="64" cy="76" r="4.6" fill="#60a5fa" stroke="#0b1120" stroke-width="2"/>
 </g>
 <text x="70" y="212" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-2" fill="#ecf0fa">MindSearch</text>
 <text x="73" y="253" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="23" fill="#b9c5dd">Find anything you have saved, by describing it.</text>

@@ -8,6 +8,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { ExportDialog, type ExportRequest } from "@/components/ExportDialog";
+import { Logo } from "@/components/Shell";
 import { useFileActions } from "@/components/actions";
 import { EvidenceList, EvidenceTags } from "@/components/Evidence";
 import { FilterBar } from "@/components/FilterBar";
@@ -247,10 +248,18 @@ function Welcome() {
   const go = useNavigate();
   const [words, setWords] = useState("");
   return (
-    <div className="mx-auto flex max-w-[660px] flex-col gap-5 px-5 pt-[7vh] pb-10">
-      <div>
-        <h1 className="text-[30px] leading-tight font-semibold tracking-[-0.02em]">Find anything you have saved, by describing it</h1>
-        <p className="muted mt-3 text-[15px]">MindSearch reads the documents, pictures and code in the folders you choose, and remembers what they are about. Everything stays on this computer.</p>
+    <div className="mx-auto flex max-w-[740px] flex-col gap-5 px-5 pt-[5vh] pb-10">
+      <div className="flex items-start gap-4">
+        <div className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl border border-line bg-surface shadow-lift"><Logo size={38} /></div>
+        <div>
+          <h1 className="text-[28px] leading-tight font-bold tracking-[-0.025em]">Welcome to MindSearch</h1>
+          <p className="muted mt-1.5 text-[14.5px]">Find anything you have saved — by describing it. Your documents, images and code stay private on this computer.</p>
+        </div>
+      </div>
+      <div className="grid gap-2.5 sm:grid-cols-3">
+        <div className="panel p-3.5"><HardDrive size={16} className="text-cyan" /><h2 className="mt-2 text-[13px] font-semibold">Private local search</h2><p className="faint mt-1 text-[12px]">Instant full-text and semantic indexing across PDFs, Office files, images, code and archives.</p></div>
+        <div className="panel p-3.5"><MessageCircleQuestion size={16} className="text-blue" /><h2 className="mt-2 text-[13px] font-semibold">Cited AI answers</h2><p className="faint mt-1 text-[12px]">Ask questions across your files, public open web sources, or both together with verifiable citations.</p></div>
+        <div className="panel p-3.5"><Waypoints size={16} className="text-violet" /><h2 className="mt-2 text-[13px] font-semibold">Knowledge graph</h2><p className="faint mt-1 text-[12px]">Explore connected topics, projects, timelines and visual clusters in 2D and 3D.</p></div>
       </div>
       {online && <section className="panel p-5"><h2 className="h2">Search public sources</h2><p className="muted mt-1 mb-3 text-[13.5px]">Search Wikipedia, Microsoft Learn, MDN and Crossref. Only the submitted query goes to these services.</p><form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); if (words.trim()) go(webLink(words.trim())); }}><input className="field min-w-0 flex-1" aria-label="Search the web" value={words} onChange={(e) => setWords(e.target.value)} maxLength={400} /><button className="btn" disabled={!words.trim()}><Globe size={14} />Search</button></form></section>}
       <Storage/><section className="panel p-5"><h2 className="h2">{window.__TAURI__ ? "Add individual files or folders" : "Choose your first folder"}</h2><p className="muted mt-1 mb-4 text-[13.5px]">Documents or a project folder is a good start. You can add more, pause or remove folders at any time.</p><AddFiles/> <button className="btn" onClick={start}><FolderPlus size={15} />Add a folder</button></section>

@@ -26,3 +26,5 @@ before-*.tgz
 releases/*.exe
 releases/*.dmg
 releases/*.msi
+
+target-*/

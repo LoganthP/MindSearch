@@ -1,14 +1,177 @@
 <!doctype html>
 <html lang="en">
-<meta charset="utf-8" />
-<title>MindSearch</title>
-<style>
-  :root { color-scheme: light dark; }
-  body { margin: 0; height: 100vh; display: grid; place-content: center; justify-items: center; gap: 14px; font: 14px system-ui, sans-serif; background: light-dark(#eef1f9, #0d121e); color: light-dark(#3f4860, #a7b0c6); text-align: center; }
-  svg { width: 56px; }
-  p { margin: 0; max-width: 460px; line-height: 1.5; white-space: pre-line; }
-</style>
-<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path stroke="#7c6cf0" d="M3 10v4M21 9.500v5"/><path stroke="#5b8def" d="M7.500 7v10M16.500 6v12"/><path stroke="#22b8d6" d="M12 3v18"/></svg>
-<p id="text" role="status">Starting MindSearch</p>
-<script src="splash.js"></script>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MindSearch</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: light-dark(#eef2f9, #070b14);
+      --glow-c: light-dark(rgba(6, 182, 212, 0.14), rgba(34, 211, 238, 0.16));
+      --glow-v: light-dark(rgba(124, 58, 237, 0.12), rgba(139, 92, 246, 0.18));
+      --ink: light-dark(#0f172a, #ecf0fa);
+      --muted: light-dark(#51607e, #94a3b8);
+      --tile: light-dark(#0f172a, #0b1120);
+      --track: light-dark(rgba(15, 23, 42, 0.1), rgba(255, 255, 255, 0.1));
+      --bad-bg: light-dark(#fde8ea, rgba(220, 38, 38, 0.16));
+      --bad-ink: light-dark(#991b1b, #fca5a5);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      height: 100vh;
+      display: grid;
+      place-content: center;
+      justify-items: center;
+      gap: 14px;
+      padding: 24px;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(620px 360px at 22% 18%, var(--glow-c), transparent 65%),
+        radial-gradient(560px 340px at 80% 84%, var(--glow-v), transparent 65%),
+        var(--bg);
+      color: var(--ink);
+      text-align: center;
+      user-select: none;
+      overflow: hidden;
+    }
+    .emblem {
+      width: 88px;
+      height: 88px;
+      filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.28));
+      animation: settle 420ms cubic-bezier(0.22, 0.8, 0.3, 1) both;
+    }
+    .orbit {
+      transform-origin: 64px 64px;
+      animation: spin 18s linear infinite;
+    }
+    .aperture {
+      transform-origin: 64px 39.5px;
+      animation: pulse 2.4s ease-in-out infinite;
+    }
+    .wordmark {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-top: 2px;
+      animation: settle 480ms 60ms cubic-bezier(0.22, 0.8, 0.3, 1) both;
+    }
+    .brand {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1;
+    }
+    .brand span {
+      background: linear-gradient(90deg, #06b6d4, #3b82f6 52%, #8b5cf6);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .version {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid var(--track);
+    }
+    .rail {
+      width: 180px;
+      height: 3px;
+      border-radius: 999px;
+      background: var(--track);
+      overflow: hidden;
+      margin-top: 2px;
+    }
+    .rail > span {
+      display: block;
+      width: 44%;
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #06b6d4, #3b82f6, #8b5cf6);
+      animation: sweep 1.35s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    .status {
+      margin: 0;
+      max-width: 460px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--muted);
+      white-space: pre-line;
+      animation: settle 520ms 120ms cubic-bezier(0.22, 0.8, 0.3, 1) both;
+    }
+    .status.error {
+      padding: 12px 16px;
+      border-radius: 10px;
+      background: var(--bad-bg);
+      color: var(--bad-ink);
+      user-select: text;
+      text-align: left;
+      font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+      font-size: 12px;
+    }
+    .hide { display: none; }
+    @keyframes settle { from { opacity: 0; transform: translateY(6px) scale(0.98); } to { opacity: 1; transform: none; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 0.92; } 50% { transform: scale(1.1); opacity: 1; } }
+    @keyframes sweep { 0% { transform: translateX(-110%); } 100% { transform: translateX(250%); } }
+    @media (prefers-reduced-motion: reduce) {
+      .emblem, .orbit, .aperture, .wordmark, .status, .rail > span { animation: none; }
+      .rail > span { width: 100%; opacity: 0.6; }
+    }
+  </style>
+</head>
+<body>
+  <svg class="emblem" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="sp-bg" x1="10" y1="6" x2="118" y2="122" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#111a2e"/>
+        <stop offset="100%" stop-color="#070b14"/>
+      </linearGradient>
+      <linearGradient id="sp-rim" x1="4" y1="4" x2="124" y2="124" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+        <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.52"/>
+      </linearGradient>
+      <linearGradient id="sp-ml" x1="28" y1="96" x2="64" y2="42" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#06b6d4"/>
+        <stop offset="100%" stop-color="#3b82f6"/>
+      </linearGradient>
+      <linearGradient id="sp-mr" x1="64" y1="42" x2="100" y2="96" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#3b82f6"/>
+        <stop offset="100%" stop-color="#a78bfa"/>
+      </linearGradient>
+      <linearGradient id="sp-arc" x1="24" y1="36" x2="104" y2="36" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#22d3ee"/>
+        <stop offset="50%" stop-color="#60a5fa"/>
+        <stop offset="100%" stop-color="#a78bfa"/>
+      </linearGradient>
+    </defs>
+    <rect x="4" y="4" width="120" height="120" rx="29" fill="url(#sp-bg)"/>
+    <rect x="5" y="5" width="118" height="118" rx="28" stroke="url(#sp-rim)" stroke-width="1.8"/>
+    <circle class="orbit" cx="64" cy="64" r="44" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="1.4" stroke-dasharray="3 6"/>
+    <path d="M29 44 Q64 26 99 44" stroke="url(#sp-arc)" stroke-opacity="0.34" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M29 92 L64 75 L99 92" stroke="#60a5fa" stroke-opacity="0.24" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M29 92 V44 L64 76" stroke="url(#sp-ml)" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M99 92 V44 L64 76" stroke="url(#sp-mr)" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="aperture">
+      <path d="M64 29 L74.5 39.5 L64 50 L53.5 39.5 Z" fill="#0b1120" stroke="url(#sp-arc)" stroke-width="3.2" stroke-linejoin="round"/>
+      <circle cx="64" cy="39.5" r="3.6" fill="#67e8f9"/>
+    </g>
+    <circle cx="29" cy="44" r="5" fill="#22d3ee" stroke="#0b1120" stroke-width="2"/>
+    <circle cx="99" cy="44" r="5" fill="#a78bfa" stroke="#0b1120" stroke-width="2"/>
+    <circle cx="64" cy="76" r="4.6" fill="#60a5fa" stroke="#0b1120" stroke-width="2"/>
+    <circle cx="29" cy="92" r="3.4" fill="#06b6d4" stroke="#0b1120" stroke-width="1.6"/>
+    <circle cx="99" cy="92" r="3.4" fill="#8b5cf6" stroke="#0b1120" stroke-width="1.6"/>
+  </svg>
+  <div class="wordmark">
+    <div class="brand">Mind<span>Search</span></div>
+    <span class="version">v1.2.1</span>
+  </div>
+  <div class="rail" id="rail" aria-hidden="true"><span></span></div>
+  <p class="status" id="text" role="status">Starting local search engine and database…</p>
+  <script src="splash.js"></script>
+</body>
 </html>

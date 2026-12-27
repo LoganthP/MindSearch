@@ -1,6 +1,6 @@
 import { ChevronRight, FolderClosed, Hash, Library, LayoutGrid, Monitor, Moon, PanelLeftClose, PanelLeftOpen, Pause, Scan, Search, Shapes, Sun, WifiOff, X } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useId, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { NavLink, useLocation, useNavigate } from "react-router-dom";
 import { count } from "@/lib/format";
@@ -12,8 +12,30 @@ import { isAt, placeOf, PLACES, SETTINGS, type Place } from "./nav";
 import { EASE, IconButton, Menu, MenuItem, MenuLabel, Tip } from "./ui";
 
 export function Logo({ size = 24 }: { size?: number }) {
-  const bars = [[4, 5], [8, 9], [12, 16], [16, 11.5], [20, 6]];
-  return <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden>{bars.map(([x, h], i) => <line key={x} x1={x} x2={x} y1={12 - h / 2} y2={12 + h / 2} strokeWidth={2} strokeLinecap="round" stroke={i === 2 ? "var(--cyan)" : i === 3 ? "var(--violet)" : i === 1 ? "var(--blue)" : "var(--line-strong)"} />)}</svg>;
+  const uid = useId().replace(/:/g, "");
+  return (
+    <svg width={size} height={size} viewBox="0 0 128 128" fill="none" aria-hidden className="shrink-0">
+      <defs>
+        <linearGradient id={`${uid}-l`} x1="22" y1="98" x2="64" y2="38" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="var(--cyan)" />
+          <stop offset="100%" stopColor="var(--blue)" />
+        </linearGradient>
+        <linearGradient id={`${uid}-r`} x1="64" y1="38" x2="106" y2="98" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="var(--blue)" />
+          <stop offset="100%" stopColor="var(--violet)" />
+        </linearGradient>
+      </defs>
+      <path d="M22 42 Q64 20 106 42" stroke={`url(#${uid}-l)`} strokeOpacity="0.38" strokeWidth="2.6" strokeLinecap="round" />
+      <path d="M22 98 L64 78 L106 98" stroke="var(--blue)" strokeOpacity="0.28" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M22 98 V42 L64 80" stroke={`url(#${uid}-l)`} strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M106 98 V42 L64 80" stroke={`url(#${uid}-r)`} strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M64 23 L76 35 L64 47 L52 35 Z" fill="none" stroke={`url(#${uid}-r)`} strokeWidth="4.4" strokeLinejoin="round" />
+      <circle cx="64" cy="35" r="4.6" fill="var(--cyan)" />
+      <circle cx="22" cy="42" r="5.5" fill="var(--cyan)" />
+      <circle cx="106" cy="42" r="5.5" fill="var(--violet)" />
+      <circle cx="64" cy="80" r="5.2" fill="var(--blue)" />
+    </svg>
+  );
 }
 
 /** Navigation at the side: always visible, one click to every module. */
