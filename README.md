@@ -682,4 +682,3 @@ Made by **LoganthP**
 <sub>If MindSearch found something you thought was lost, a ⭐ is much appreciated.</sub>
 
 </div>
-<img src="assets/divider.svg" width="100%" alt=""/>
