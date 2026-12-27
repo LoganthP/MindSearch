@@ -28,7 +28,19 @@ jobs:
         working-directory: frontend
       - run: npm test -- --maxWorkers=1
         working-directory: frontend
-      - run: uv pip install --system -r requirements.lock pytest reportlab
+      - name: Resolve Intel-compatible wheels for tests and packaging
+        if: matrix.runner == 'macos-15-intel'
+        working-directory: backend
+        run: |
+          # Use the existing pins as preferences and backtrack for missing Intel wheels.
+          uv pip compile pyproject.toml --python-version 3.12 --only-binary :all: -o requirements.lock
+      - name: Save resolved Intel dependencies
+        if: matrix.runner == 'macos-15-intel'
+        uses: actions/upload-artifact@v4
+        with:
+          name: MindSearch-intel-requirements
+          path: backend/requirements.lock
+      - run: uv pip install --system --only-binary :all: -r requirements.lock pytest reportlab
         working-directory: backend
       - run: python -m pytest -q
         working-directory: backend
