@@ -677,11 +677,9 @@ Some documents have a part about an earlier version that ran in Docker. That way
 
 **MindSearch** · Find anything you have saved, by describing it
 
-Made by **Loganth P**
-
-<a href="https://github.com/LoganthP"><img src="https://img.shields.io/badge/GitHub-LoganthP-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/loganth-p-158667280/"><img src="https://img.shields.io/badge/LinkedIn-Loganth_P-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+Made by **LoganthP**
 
 <sub>If MindSearch found something you thought was lost, a ⭐ is much appreciated.</sub>
 
 </div>
+<img src="assets/divider.svg" width="100%" alt=""/>
