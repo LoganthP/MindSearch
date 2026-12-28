@@ -91,12 +91,16 @@ const PAGES = [
 // ---- The download button follows what is really published
 {
   const REPO = "LoganthP/MindSearch", button = $("download"), label = button.querySelector("span"), note = $("download-note");
-  fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { accept: "application/vnd.github+json" } }).then(async (r) => {
+  fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { cache: "no-store", headers: { accept: "application/vnd.github+json" } }).then(async (r) => {
     const rel = r.ok && await r.json(), file = rel && rel.assets.find((a) => a.name === "MindSearch-Setup.exe");
-    if (!file) return;
-    label.textContent = "Download for Windows";
-    note.textContent = `Version ${rel.tag_name.replace(/^v/, "")}, ${Math.round(file.size / 1e6)} MB. For Windows 10 and 11, 64-bit. The installer is not signed, so Windows may ask you to confirm.`;
-    for (const a of document.querySelectorAll("[data-get]")) { a.textContent = "Download for Windows"; }
+    if (!file || !/^v\d+\.\d+\.\d+$/.test(rel.tag_name)) return;
+    const parts = rel.tag_name.slice(1).split(".").map(Number);
+    const delta = parts.map((n, i) => n - [1, 2, 3][i]).find(n => n !== 0);
+    if (delta < 0) return;
+    button.href = `https://github.com/${REPO}/releases/download/${rel.tag_name}/MindSearch-Setup.exe`;
+    label.textContent = `Download ${rel.tag_name} for Windows`;
+    note.textContent = `Version ${rel.tag_name.replace(/^v/, "")}, ${Math.round(file.size / 1048576)} MiB. For Windows 10 and 11, 64-bit. The installer is not signed, so Windows may ask you to confirm.`;
+    for (const a of document.querySelectorAll("[data-get]")) { a.textContent = label.textContent; a.href = button.href; }
   }).catch(() => {});
   $("copy").addEventListener("click", async (e) => { const b = e.currentTarget; try { await navigator.clipboard.writeText($("code").textContent); b.textContent = "Copied"; } catch { getSelection().selectAllChildren($("code")); b.textContent = "Selected"; } setTimeout(() => (b.textContent = "Copy"), 1800); });
 }

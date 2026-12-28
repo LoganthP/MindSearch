@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="MindSearch. Find anything you have saved, by describing it." width="100%"/>
 
-<p><a href="https://loganthp.github.io/MindSearch/">Website</a> · <a href="https://github.com/LoganthP/MindSearch/releases/latest/download/MindSearch-Setup.exe">Download latest Windows installer (.exe, x64)</a> · <a href="https://github.com/LoganthP/MindSearch/releases">All releases</a></p>
+<p><a href="https://loganthp.github.io/MindSearch/">Website</a> · <a href="https://github.com/LoganthP/MindSearch/releases/latest/download/MindSearch-Setup.exe">Download latest Windows installer (.exe, x64)</a> · <a href="https://github.com/LoganthP/MindSearch/releases/download/v1.2.3/MindSearch-Setup.exe">Windows v1.2.3 (.exe)</a> · <a href="https://github.com/LoganthP/MindSearch/releases">All releases</a></p>
 
 <a href="#-quick-start">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=5893FF&center=true&vCenter=true&width=820&lines=Search+your+files+by+what+they+mean.;Describe+a+photo+and+find+it.;Ask+a+question%2C+get+the+page+it+came+from.;Walk+through+your+files+in+3D.;The+index+stays+on+your+computer." alt="Search by meaning, find photos by description, ask with sources, explore in 3D"/>
@@ -184,7 +184,7 @@ All screenshots show the real app with the files in [`sample-library`](sample-li
 
 ## ⚡ Quick start
 
-[Download MindSearch for Windows 10 or 11 (x64)](https://github.com/LoganthP/MindSearch/releases/latest/download/MindSearch-Setup.exe). Run the unsigned installer and follow the setup wizard, then continue to First steps. You can check the SHA256 on the [latest release](https://github.com/LoganthP/MindSearch/releases/latest). To run from source, follow the instructions below or [build the installer](#-build-the-desktop-app) yourself.
+[Download MindSearch v1.2.3 for Windows 10 or 11 (x64)](https://github.com/LoganthP/MindSearch/releases/download/v1.2.3/MindSearch-Setup.exe). Run the unsigned installer and follow the setup wizard, then continue to First steps. You can check the SHA256 on the [v1.2.3 release](https://github.com/LoganthP/MindSearch/releases/tag/v1.2.3). To run from source, follow the instructions below or [build the installer](#-build-the-desktop-app) yourself.
 
 ### What you need
 
